@@ -42,7 +42,7 @@ One can add a circle with the following syntax:
         type: "raphael",
         subtype: "add_circle",
         paper: "Paper",
-        id: "Peter",
+        id: "MyCircle",
         time: 4400,
         cx: 50,
         cy: 50,
@@ -64,7 +64,7 @@ Adding a rectangle  looks like this:
         type: "raphael",
         subtype: "add_rectangle",
         paper: "Paper",
-        id: "Peter",
+        id: "MyRectangle",
         time: 4400,
         x: 0,
         y: 0,
@@ -73,4 +73,21 @@ Adding a rectangle  looks like this:
         attr: { "fill": "green" } 
         };
 ``` 
+
+### Remove elements
+
+To remove an element you just have to point to its id:
+
+
+```javascript
+  e = {
+        type: "raphael",
+        subtype: "remove",
+        id: "MyRectangle",
+        time: 9900,
+        };
+``` 
+
+### Animations
+
 
