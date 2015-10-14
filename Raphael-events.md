@@ -1,5 +1,3 @@
-Welcome to the loopedEvents wiki!
-
 ## Raphael
 
 Looped Events now supports the **Raphael Library**
