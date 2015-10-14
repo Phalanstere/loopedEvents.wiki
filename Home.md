@@ -3,7 +3,7 @@ Welcome to the loopedEvents wiki!
 Looped Events now supports the **Raphael Library**
 You will find the necessary command as templates (and may use them without knowing about all the libraries dertails), but for the sake of a complete documentation they will be listed her.
 
-To create a paper you trigger the following command:
+To create a canvas (in Raphaels terminology: a **paper**) you trigger the following command:
 
 ```javascript
 e = {
@@ -17,4 +17,18 @@ e = {
         height: 300
         };
 	
+``` 
+If you chose a div the repective canvas will have the size of its parent element.
+In anyway, it will be identifiacle by its idea.
+
+To remove a canvas you write:
+
+```javascript
+
+    e = {
+        type: "raphael",
+        subtype: "remove_paper",
+        id: "Paper",
+        time: 10900,
+        };
 ``` 
