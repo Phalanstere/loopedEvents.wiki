@@ -1,5 +1,7 @@
 Welcome to the loopedEvents wiki!
 
+## Raphael
+
 Looped Events now supports the **Raphael Library**
 You will find the necessary command as templates (and may use them without knowing about all the libraries dertails), but for the sake of a complete documentation they will be listed her.
 
