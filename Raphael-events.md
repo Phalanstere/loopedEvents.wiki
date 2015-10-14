@@ -54,3 +54,23 @@ One can add a circle with the following syntax:
 Since you may have a multitude of paper (canvas) elements, you have to know, in which paper the element shall be drawn. Therefor the **paper** attrute - that points to the id of the paper.
 
 The **id** property hold the id of the element, with this pointer you can remove it or assign animations to it.
+
+
+Adding a rectangle  looks like this:
+
+
+```javascript
+ e = {
+        type: "raphael",
+        subtype: "add_rectangle",
+        paper: "Paper",
+        id: "Peter",
+        time: 4400,
+        x: 0,
+        y: 0,
+        width: 100,
+        height: 100,
+        attr: { "fill": "green" } 
+        };
+``` 
+
