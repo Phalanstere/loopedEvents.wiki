@@ -82,9 +82,9 @@ You can also pass event functions, like this:
  e = {
         type: "raphael",
         subtype: "add_circle",
-        paper: "Papier",
-        id: "Peter",
-        click: clickme,
+        paper: "Paper",
+        id: "MyRexctange",
+        click: clickfunction,
 
         };
 ``` 
