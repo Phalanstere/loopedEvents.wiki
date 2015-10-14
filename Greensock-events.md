@@ -26,6 +26,22 @@ You have the full palette of options at hand, that you have also in css. Text sh
 
 
 Since the **-** token is not allowed in js, you have to modify these expressions.
-Instead of **font-size**  you have to write **fontSize**
+Instead of **font-size**  you have to write (in the so called Camel style) **fontSize**
 
+## Arrays of events
 
+You can also trigger a list of events. 
+Since all these events are administered by a single timeline, this is a very handy and processor-friendly notation.
+
+```javascript
+ e = {
+        type: "greensockArray",
+        div: "Fenster",
+        time: 2500,
+        duration: 1500,
+        events: [
+                { duration: 500,    top: -20, color: "blue", letterSpacing: "-2", ease: "Bounce.easeIn"},
+                { duration: 500, top: 100, color: "orange", delay: 500}
+                ]
+        };
+``` 
