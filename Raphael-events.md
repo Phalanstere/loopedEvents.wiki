@@ -32,3 +32,24 @@ To remove a canvas you write:
         time: 10900,
         };
 ``` 
+
+### Adding elements
+
+One can add a circle with the following syntax:
+
+```javascript
+ e = {
+        type: "raphael",
+        subtype: "add_circle",
+        paper: "Papier",
+        id: "Peter",
+        time: 4400,
+        duration: 20, 
+        cx: 50,
+        cy: 150,
+        r: 20,
+        attr: { "fill": "green" } 
+        };
+``` 
+
+
