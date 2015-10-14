@@ -108,3 +108,26 @@ An animation points to the the **id** of the element. Since you may use the same
 
 The **duration** says, how lon the aninmaton will be.
 The **animation** property holds all the value you might know from Raphael itself.
+
+
+
+### Arrays of events
+
+It might be useful to bundle a list of events in one command. You can do that with the following syntax:
+
+
+```javascript
+  e = {
+        type: "raphael",
+        subtype: "sequence",
+        time: 8400,
+        duration: 900,
+        events: [
+                { type: "animate", id: "Peter", duration: 900, animation: { "fill": "purple" }  },
+                { type: "animate", id: "Hans", duration: 900, animation: { fill: "yellow", width: 100, height: 100}  }
+                ]
+        };
+``` 
+
+
+The **sequence** tells the engine that it has to digest an array of events. Each single event conforms to the syntax which is listed above.
