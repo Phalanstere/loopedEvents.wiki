@@ -41,15 +41,16 @@ One can add a circle with the following syntax:
  e = {
         type: "raphael",
         subtype: "add_circle",
-        paper: "Papier",
+        paper: "Paper",
         id: "Peter",
         time: 4400,
-        duration: 20, 
         cx: 50,
-        cy: 150,
+        cy: 50,
         r: 20,
         attr: { "fill": "green" } 
         };
 ``` 
 
+Since you may have a multitude of paper (canvas) elements, you have to know, in which paper the element shall be drawn. Therefor the **paper** attrute - that points to the id of the paper.
 
+The **id** property hold the id of the element, with this pointer you can remove it or assign animations to it.
