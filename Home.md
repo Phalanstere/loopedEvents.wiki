@@ -5,13 +5,13 @@ You will find the necessary command as templates (and may use them without knowi
 
 To create a paper you trigger the following command:
 
-` e = {`
-        `type: "raphael",`
-        `subtype: "create_paper",`
-        `div: "Titelei",`
-        `id: "Papier",`
-        `time: 4200,`
-        `duration: 20, `
-        `width: 300,`
-        `height: 300`
-        `};`
+ '''e = {
+        type: "raphael",
+        subtype: "create_paper",
+        div: "Titelei",
+        id: "Papier",
+        time: 4200,
+        duration: 20, 
+        width: 300,
+        height: 300
+        };'''
