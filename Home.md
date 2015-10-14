@@ -9,8 +9,8 @@ To create a paper you trigger the following command:
 e = {
         type: "raphael",
         subtype: "create_paper",
-        div: "Titelei",
-        id: "Papier",
+        div: "element",           // this is optional
+        id: "Paper",              // the ID of the canvas element
         time: 4200,
         duration: 20, 
         width: 300,
