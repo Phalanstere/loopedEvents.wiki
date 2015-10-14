@@ -2,6 +2,7 @@ Looped Events supports the powerful **Greensock** library.
 
 ## Adding events:
 
+```javascript
  var e = {
         type: "greensock",
         div: "Fenster",
@@ -13,3 +14,7 @@ Looped Events supports the powerful **Greensock** library.
         left: 100,
         ease: "Sine.easeOut"
         };
+	
+``` 
+
+* The **div** parameter refers to the div you want to be affected.
