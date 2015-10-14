@@ -1,0 +1,1 @@
+Looped Events supports the powerful **Greensock** library.
