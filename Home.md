@@ -5,7 +5,8 @@ You will find the necessary command as templates (and may use them without knowi
 
 To create a paper you trigger the following command:
 
- '''e = {
+```javascript
+e = {
         type: "raphael",
         subtype: "create_paper",
         div: "Titelei",
@@ -14,4 +15,6 @@ To create a paper you trigger the following command:
         duration: 20, 
         width: 300,
         height: 300
-        };'''
+        };
+	
+``` 
