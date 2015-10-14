@@ -1,7 +1,7 @@
 ## Raphael
 
 Looped Events now supports the **Raphael Library**
-You will find the necessary command as templates (and may use them without knowing about all the libraries dertails), but for the sake of a complete documentation they will be listed her.
+You will find the necessary command as templates (and may use them without knowing about all the libraries dertails), but for the sake of a complete documentation they will be listed here too.
 
 To create a canvas (in Raphaels terminology: a **paper**) you trigger the following command:
 
@@ -91,3 +91,20 @@ To remove an element you just have to point to its id:
 ### Animations
 
 
+```javascript
+ e = {
+        type: "raphael",
+        subtype: "animation",
+        paper: "Paper",
+        id: "MyRectangle",
+        time: 4900,
+        duration: 900, 
+        animation: { "fill": "white", "width": 12, "height": 12, "opacity": 0.5 } 
+
+        };
+``` 
+
+An animation points to the the **id** of the element. Since you may use the same id in vaious paper contexts, it it recommendable to refer to the **paper** context too.
+
+The **duration** says, how lon the aninmaton will be.
+The **animation** property holds all the value you might know from Raphael itself.
