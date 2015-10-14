@@ -74,6 +74,31 @@ Adding a rectangle  looks like this:
         };
 ``` 
 
+### Passing events
+
+You can also pass event functions, like this:
+
+```javascript
+ e = {
+        type: "raphael",
+        subtype: "add_circle",
+        paper: "Papier",
+        id: "Peter",
+        click: clickme,
+
+        };
+``` 
+
+vald types:
+
+* click
+* mouseover
+* mouseout
+* mousedown
+* mousemover
+
+
+
 ### Remove elements
 
 To remove an element you just have to point to its id:
